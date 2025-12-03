@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Карта Знань — Тенета Інтернету</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #0d0f17;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .map-container {
+        max-width: 1100px;
+        width: 100%;
+        background: #1a1d29;
+        padding: 30px;
+        border-radius: 22px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.55);
+        animation: fadeIn 0.8s ease forwards;
+        color: #e8e8e8;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #71a7ff;
+        font-size: 32px;
+        text-shadow: 0 0 10px rgba(114,170,255,0.5);
+    }
+
+    .node {
+        background: #232735;
+        padding: 20px;
+        margin: 14px 0;
+        border-left: 6px solid #71a7ff;
+        border-radius: 15px;
+        transition: 0.35s ease;
+        cursor: pointer;
+        opacity: 0;
+        animation: nodeAppear 1s ease forwards;
+    }
+
+    @keyframes nodeAppear {
+        from { opacity: 0; transform: translateX(-25px); }
+        to { opacity: 1; transform: translateX(0); }
+    }
+
+    .node:hover {
+        transform: scale(1.04) translateY(-3px);
+        background: #2b3145;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+    }
+
+    .node img {
+        width: 100%;
+        border-radius: 12px;
+        margin-top: 10px;
+        transition: 0.3s;
+    }
+
+    .node:hover img {
+        transform: scale(1.05);
+    }
+
+    .flex-img {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .flex-img img {
+        width: calc(50% - 10px);
+        border-radius: 10px;
+    }
+
+    @media (max-width: 600px) {
+        .flex-img img { width: 100%; }
+    }
+</style>
+</head>
+<body>
+<div class="map-container">
+    <h1>Тенета Інтернету — Розширена Карта Знань</h1>
+
+    <div class="node">
+        <strong>1. Що таке Інтернет?</strong><br>
+        Інтернет — це глобальна система з'єднаних комп'ютерних мереж, що використовує стандартизовані протоколи комунікації. 
+        Він дозволяє передавати дані, спілкуватися та отримувати доступ до ресурсів незалежно від географії.
+        <div class="flex-img">
+            <img src="https://cdn.pixabay.com/photo/2017/01/31/17/44/network-2024024_1280.jpg">
+            <img src="https://cdn.pixabay.com/photo/2016/11/29/05/08/technology-1869304_1280.jpg">
+        </div>
+    </div>
+
+    <div class="node">
+        <strong>2. Історія створення Інтернету</strong><br>
+        Все почалося у 1969 році з мережі ARPANET. У 1991 Тім Бернерс-Лі створив WWW — Всесвітню павутину. 
+        Протягом 2000-х Інтернет став доступний майже кожному через розвиток мобільних мереж.
+        <img src="https://cdn.pixabay.com/photo/2020/06/04/10/08/web-5251510_1280.jpg">
+    </div>
+
+    <div class="node">
+        <strong>3. Апаратні засоби мережі</strong><br>
+        Для роботи Інтернету використовуються:
+        <ul>
+            <li>Модеми</li>
+            <li>Маршрутизатори</li>
+            <li>Комутатори</li>
+            <li>Оптичні та мідні кабелі</li>
+            <li>Сервери та дата-центри</li>
+            <li>Супутникові системи зв'язку</li>
+        </ul>
+        <div class="flex-img">
+            <img src="https://cdn.pixabay.com/photo/2014/08/26/21/27/router-428138_1280.jpg">
+            <img src="https://cdn.pixabay.com/photo/2018/05/11/09/24/server-3380366_1280.jpg">
+        </div>
+    </div>
+
+    <div class="node">
+        <strong>4. Інтернет-сервіси</strong><br>
+        Найпопулярніші сервіси:
+        <ul>
+            <li>Веб-сайти та браузери</li>
+            <li>Електронна пошта</li>
+            <li>Соціальні мережі</li>
+            <li>Хмарні сервіси</li>
+            <li>Стрімінгові платформи</li>
+            <li>Інтернет-банкінг</li>
+            <li>Онлайн-ігри</li>
+        </ul>
+        <img src="https://cdn.pixabay.com/photo/2016/03/09/09/17/communication-1245577_1280.jpg">
+    </div>
+
+    <div class="node">
+        <strong>5. Значення Інтернету для людини</strong><br>
+        Інтернет відіграє ключову роль у житті людини:
+        <ul>
+            <li>Надає доступ до знань і освіти</li>
+            <li>Спрощує спілкування</li>
+            <li>Відкриває можливості для роботи онлайн</li>
+            <li>Допомагає у творчості та саморозвитку</li>
+            <li>Дозволяє працювати з документами у хмарі</li>
+            <li>Підтримує бізнес, фінанси та торгівлю</li>
+        </ul>
+        <img src="https://cdn.pixabay.com/photo/2016/11/29/04/17/technology-1869303_1280.jpg">
+    </div>
+
+    <div class="node">
+        <strong>6. Безпека в Інтернеті</strong><br>
+        Дуже важливо знати про кібербезпеку:
+        <ul>
+            <li>Сильні паролі</li>
+            <li>Двофакторна автентифікація</li>
+            <li>Шифрування даних</li>
+            <li>Захист від вірусів</li>
+            <li>Обережність у соціальних мережах</li>
+        </ul>
+        <img src="https://cdn.pixabay.com/photo/2020/04/23/16/44/cyber-5088304_1280.jpg">
+    </div>
+</div>
+</body>
+</html>
